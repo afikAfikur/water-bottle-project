@@ -1,0 +1,55 @@
+.img{
+    width: 220px;
+    height: auto;
+    border-radius: 20px;
+}
+.card{
+    border: 2px solid gray;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    border-radius: 25px;
+}
+.griding{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+  
+}
+.btn{
+    font-size:24px ;
+    font-weight: 600;
+    border-radius: 15px;
+    padding: 7px;
+}
+.imgcart{
+border: 1px solid gray;
+padding:2px;
+border-radius: 25px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.imgcart img{
+width: 80px;
+height: auto;
+border-radius: 25px;
+}
+.flexingli{
+    display: flex;
+    gap: 20px;
+}
+.cross{
+    width: 12px;
+    height: auto;
+}
+.crossbtn{
+    
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0;
+}
